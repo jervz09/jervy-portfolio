@@ -14,7 +14,7 @@
 
 ## Asset provenance
 
-- `public/images/projects/classquest-home.png` — existing ClassQuest landing-page capture in the portfolio repository.
+- `public/images/projects/classquest-home.png` — latest ClassQuest landing-page capture supplied for this portfolio refresh.
 - `public/images/projects/mathquest/integer-ace-story.png` — copied from the verified Integer Ace repository's `assets/get_started/3.png`.
 
 The MathQuest/Integer Ace visuals are intentionally described as product direction and learning assets; no performance or adoption metrics are presented. Current release/analytics evidence is kept in the source repositories rather than copied into portfolio marketing claims.
