@@ -48,12 +48,12 @@ export function Hero() {
           <div className="mt-9 flex flex-wrap gap-3">
             <Button asChild>
               <a href="#projects">
-                View projects <ArrowDownRight size={16} />
+                {profile.portfolioCtaLabel} <ArrowDownRight size={16} />
               </a>
             </Button>
             <Button asChild variant="secondary">
               <a href={profile.resumeUrl} download={profile.resumeFileName}>
-                Download resume
+                {profile.resumeCtaLabel}
               </a>
             </Button>
           </div>

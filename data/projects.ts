@@ -171,8 +171,12 @@ export const projects: Project[] = [
     slug: "classquest",
     name: "ClassQuest",
     description:
-      "A classroom learning application that organizes teacher quests, quizzes, XP, achievements, and leaderboards into distinct teacher and student workflows.",
+      "A classroom learning platform that connects teacher-led quests and content management with student quizzes, XP, achievements, and private class leaderboards.",
     image: "/images/projects/classquest-home.png",
+    secondaryImage: "/images/projects/mathquest/integer-ace-story.png",
+    secondaryImageFit: "cover",
+    visualLabel: "ClassQuest · web",
+    secondaryVisualLabel: "MathQuest · Integer Ace",
     features: [
       "Teacher Quests",
       "Interactive Quizzes",
@@ -190,14 +194,14 @@ export const projects: Project[] = [
     liveUrl: "https://classquest-app.vercel.app",
     caseStudy: {
       overview:
-        "ClassQuest is a gamified classroom application where teachers organize learning challenges and students participate through quizzes, XP, achievements, and class leaderboards.",
+        "ClassQuest is the teacher and classroom layer of a broader learning direction: teachers create and publish learning activities, while students participate through quizzes, XP, achievements, and private class leaderboards. MathQuest extends that direction into subject learning, with Integer Ace as an offline-first math experience.",
       problem:
-        "Classroom activities and learning progress need clear interfaces for two different audiences: teachers managing challenges and students taking part in them.",
-      role: "My project work focuses on the web application experience, including teacher and student workflows, learning activities, and the presentation of progress and achievements.",
+        "Classroom activities and learning progress need clear interfaces for teachers managing content and students taking part in it. The product direction also needs a path from teacher-published content to a focused student learning experience.",
+      role: "My project work focuses on the web application experience, including teacher authoring and publishing workflows, student participation, learning activities, and the presentation of progress and achievements. I also connected the ClassQuest direction with MathQuest and Integer Ace content releases.",
       technicalWork:
-        "Use Next.js, React, TypeScript, and Tailwind CSS to organize quest, quiz, and progress interfaces. The frontend presents role-based workflows and responsive screens for learning activities and class competition.",
+        "Use Next.js, React, TypeScript, Tailwind CSS, Supabase, and versioned content-release flows to organize quest, quiz, class, analytics, and progress interfaces. Integer Ace is a Flutter client that consumes published MathQuest releases for offline learning, lessons, exercises, quizzes, and progress.",
       engineeringContext:
-        "The technical emphasis is UI engineering across related workflows: making activities, progress, levels, and achievements understandable within a consistent application experience.",
+        "The technical emphasis is UI engineering across related workflows: making authoring, publishing, activities, progress, levels, and achievements understandable within a consistent application experience while keeping student content usable offline.",
     },
   },
 ];

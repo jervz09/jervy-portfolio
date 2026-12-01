@@ -144,7 +144,7 @@ export default async function CaseStudy({
           Discuss an engineering opportunity
         </Link>
         <a href={profile.resumeUrl} download={profile.resumeFileName}>
-          Download resume
+          {profile.resumeCtaLabel}
         </a>
       </div>
     </main>

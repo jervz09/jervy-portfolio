@@ -29,7 +29,7 @@ export function Contact() {
             </Button>
             <Button asChild variant="secondary">
               <a href={profile.resumeUrl} download={profile.resumeFileName}>
-                Download resume <Download size={15} />
+                {profile.resumeCtaLabel} <Download size={15} />
               </a>
             </Button>
           </div>

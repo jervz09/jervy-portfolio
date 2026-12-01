@@ -18,6 +18,8 @@ export const profile = {
   website: "https://jervz-lab.vercel.app/",
   resumeUrl: "/resume",
   resumeFileName: "Resume - Jervy Ariola.pdf",
+  portfolioCtaLabel: "Explore my work",
+  resumeCtaLabel: "Download my resume",
   availability: "Open to engineering opportunities",
   contactHeadline: "Let’s talk about your engineering team.",
   contactDescription:

@@ -9,11 +9,54 @@ function ProjectVisual({
   name,
   image,
   imageFit = "cover",
+  secondaryImage,
+  secondaryImageFit = "cover",
+  visualLabel,
+  secondaryVisualLabel,
 }: {
   name: string;
   image?: string;
   imageFit?: "cover" | "contain";
+  secondaryImage?: string;
+  secondaryImageFit?: "cover" | "contain";
+  visualLabel?: string;
+  secondaryVisualLabel?: string;
 }) {
+  if (image && secondaryImage)
+    return (
+      <div className="relative min-h-72 overflow-hidden bg-elevated p-4 sm:p-6">
+        <div className="grid h-full min-h-72 gap-3 sm:grid-cols-[1.35fr_.65fr]">
+          <div className="relative overflow-hidden rounded-xl border border-line bg-bg shadow-xl">
+            <Image
+              src={image}
+              alt={`${name} teacher and student web preview`}
+              fill
+              sizes="(min-width: 1024px) 34vw, 100vw"
+              className={`${imageFit === "contain" ? "object-contain" : "object-cover"} object-top transition duration-500 group-hover:scale-[1.025]`}
+            />
+            {visualLabel && (
+              <span className="absolute bottom-3 left-3 rounded-full border border-white/15 bg-black/75 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur">
+                {visualLabel}
+              </span>
+            )}
+          </div>
+          <div className="relative overflow-hidden rounded-xl border border-line bg-bg shadow-xl">
+            <Image
+              src={secondaryImage}
+              alt="Integer Ace learning illustration from the MathQuest product direction"
+              fill
+              sizes="(min-width: 1024px) 18vw, 50vw"
+              className={`${secondaryImageFit === "contain" ? "object-contain" : "object-cover"} object-center transition duration-500 group-hover:scale-[1.025]`}
+            />
+            {secondaryVisualLabel && (
+              <span className="absolute bottom-3 left-3 right-3 rounded-full border border-white/15 bg-black/75 px-2.5 py-1 text-center text-[11px] font-medium text-white backdrop-blur">
+                {secondaryVisualLabel}
+              </span>
+            )}
+          </div>
+        </div>
+      </div>
+    );
   if (image)
     return (
       <div className="relative aspect-[16/10] w-full min-h-72 overflow-hidden bg-elevated">
@@ -81,6 +124,10 @@ export function Projects() {
                   name={p.name}
                   image={p.image}
                   imageFit={p.imageFit}
+                  secondaryImage={p.secondaryImage}
+                  secondaryImageFit={p.secondaryImageFit}
+                  visualLabel={p.visualLabel}
+                  secondaryVisualLabel={p.secondaryVisualLabel}
                 />
               </div>
               <div className={`p-7 sm:p-10 ${i % 2 ? "lg:order-1" : ""}`}>

@@ -71,7 +71,7 @@ export function Navbar() {
             download={profile.resumeFileName}
           >
             <Download size={15} className="transition-transform duration-200 group-hover:translate-y-0.5" />
-            Resume
+            {profile.resumeCtaLabel}
           </a>
           <button
             className="grid size-10 place-items-center rounded-xl border border-line lg:hidden"

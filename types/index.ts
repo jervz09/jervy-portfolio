@@ -12,6 +12,10 @@ export type Project = {
   description: string;
   image?: string;
   imageFit?: "cover" | "contain";
+  secondaryImage?: string;
+  secondaryImageFit?: "cover" | "contain";
+  visualLabel?: string;
+  secondaryVisualLabel?: string;
   featured?: boolean;
   features: string[];
   technologies: string[];
